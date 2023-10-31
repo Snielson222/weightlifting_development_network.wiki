@@ -20,13 +20,15 @@ As an unregistered user I want to be able to sign up in the top right corner of 
 
 Post an Exercise - Feature 1
 
-- If I am logged in or not I want to be able to real all posted exercises.
+- If I am logged in or not I want to be able to read all posted exercises.
 
 - If I am logged in I want to be able to create a new exercise with a photo uploaded through AWS.
 
 - If I am logged in I want to be able to update my posted exercises.
 
 - If I am logged in I want to be able to delete my posted exercises.
+
+- I want to see a user page containing all of my posted exercises and created workout plans.
 
 Create a Workout Routine - Feature 2 
 
@@ -36,7 +38,7 @@ Create a Workout Routine - Feature 2
 
 --- EG. fill out the first two drop downs if I have 30 minutes, an additional 2 if I have 60 minutes, and an additional two if I have 90 minutes. I can also select a warm up.
 
-- This form is saved as a post in my workout section.
+- This form is saved as a post linked from my user page to de displayed in a pleasing way.
 
 I want to be able to update my workout by clicking the update button on the workout page that takes me back to the populated form for updating.
 
