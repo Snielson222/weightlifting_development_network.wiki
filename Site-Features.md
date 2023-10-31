@@ -8,10 +8,6 @@ Post an exercise (full CRUD)
 3) Users can update their posted exercise.
 4) Users can delete their posted exercise.
 
-Make a workout routine from posted exercises (full CRUD)
-1) Users can read all of their own created workouts.
-2) Users can create a workout from the available exercises.
-3) Users can update their workout with new exercises.
-4) Users can delete their workout.
+
 
 
