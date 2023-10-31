@@ -8,6 +8,13 @@ Post an exercise (full CRUD)
 3) Users can update their posted exercise.
 4) Users can delete their posted exercise.
 
+Ratings (Stretch goal full CRUD)
+1) Users can read all reviews.
+2) Users can create a new review.
+3) Users can update their posted review.
+4) Users can delete their posted review.
+
+
 
 
 
