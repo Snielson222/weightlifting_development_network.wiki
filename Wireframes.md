@@ -1,1 +1,1 @@
-https://workout-development-network.s3.us-east-2.amazonaws.com/RB.2023-10-30.19.48.19+(2).pdf
+https://workout-development-network.s3.us-east-2.amazonaws.com/RB+2023-10-31+13.40.51.pdf
