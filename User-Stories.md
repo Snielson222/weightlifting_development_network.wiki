@@ -22,15 +22,27 @@ Post an Exercise - Feature 1
 
 - If I am logged in or not I want to be able to read all posted exercises.
 
-- If I am logged in I want to be able to create a new exercise with a photo uploaded through AWS.
+- If I am logged in I want to be able to create a new exercise with a photo uploaded through AWS a name and a description.
 
-- If I am logged in I want to be able to update my posted exercises.
+- If I am logged in I want to be able to update my posted exercises description and name.
 
 - If I am logged in I want to be able to delete my posted exercises.
 
-- I want to see a user page containing all of my posted exercises and created workout plans.
+- I want to see a user page containing all of my posted exercises.
 
-Create a Workout Routine - Feature 2 
+Post a Review - Feature 2
+
+- If I am logged in or not I want to be able to see all reviews below the description on an exercise page showing a star rating who posted it and a description.
+
+- If I am logged in and not on my own posted exercise I want to be able to post a review with star rating, and description.
+
+- If I am on an exercise page with a review I posted I want to see an update button that lets me update the stars and description of the review. 
+
+- If I am on an exercise page with a review I posted I want to see a delete button that opens a model letting me delete or keep the review and see it disappear off of the page.
+
+***FEATURES BELOW COMING SOON***
+
+Create a Workout Routine
 
 - If I am logged in I want to be able to create a workout. I want to be given simple inputs that take me to a specific form based on how many days a week I want to work out from 1-5.
 
@@ -44,4 +56,15 @@ I want to be able to update my workout by clicking the update button on the work
 
 I want to be able to delete my workout by clicking the delete button on the workout page that brings up a modal with yes DELETE or no KEEP workout.
 
-***MORE FEATURES COMING SOON***
+Favorite an exercise
+
+- I want to see a star on exercises I can click to add that exercise to my favorites.
+
+- I want to see my favorited exercises on my user page.
+
+- I want to be able to click the star again to delete a favorite.
+
+Search
+
+- I want to be able to search the repository of exercises by name and type.
+
