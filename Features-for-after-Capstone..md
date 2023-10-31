@@ -3,11 +3,11 @@ Additional functionality to get to 4 full features
 Search 
 1) Users can search all available exercises by specific parameters
 
-Ratings (Stretch goal full CRUD)
-1) Users can read all reviews.
-2) Users can create a new review.
-3) Users can update their posted review.
-4) Users can delete their posted review.
+Make a workout routine from posted exercises (full CRUD)
+1) Users can read all of their own created workouts.
+2) Users can create a workout from the available exercises.
+3) Users can update their workout with new exercises.
+4) Users can delete their workout.
 
 Favorite an exercise
 1) Users can favorite an exercise.
