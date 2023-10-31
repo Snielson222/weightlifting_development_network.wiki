@@ -1,1 +1,1 @@
-[RB 2023-10-30 19.48.19.pdf](https://github.com/Snielson222/weightlifting_development_network/files/13210655/RB.2023-10-30.19.48.19.pdf)
+![""](https://workout-development-network.s3.us-east-2.amazonaws.com/RB.2023-10-30.19.48.19+(2).pdf)
